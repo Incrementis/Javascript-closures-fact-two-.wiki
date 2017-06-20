@@ -4,8 +4,8 @@ Closures are not supported in all programming languages, but they are in Javascr
 
 This is the second one and the others can be found here:
 
-[Fact One](https://github.com/Incrementis/Javascript-closures-fact-one-)
-Fact Three (STILL IN WORK!)
+* [Fact One](https://github.com/Incrementis/Javascript-closures-fact-one-)
+* Fact Three (STILL IN WORK!)
 
 Fact two says that a variable which is defined in an outer function can be refered and ultimately used by inner functions even after the outer function has already returned. For example
 
